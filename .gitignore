@@ -2,16 +2,19 @@
 __pycache__/
 *.pyc
 
-# Data
-data/raw/
-data/processed/
+# Virtual Environment
+venv/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
 
 # Models
 models/*.pkl
 
-# Jupyter
-.ipynb_checkpoints/
+# Data
+data/raw/
+data/processed/
 
-# Env
-venv/
-.env
+# VSCode
+.vscode/
